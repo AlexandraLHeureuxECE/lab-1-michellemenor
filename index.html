@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe UI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <p class="kicker">Game Night</p>
+        <h1 class="title">Tic-Tac-Toe</h1>
+        <p class="subtitle">First to three in a row wins.</p>
+      </header>
+
+      <section class="board" aria-label="Tic-tac-toe board">
+        <button class="cell" data-cell aria-label="Top left"></button>
+        <button class="cell" data-cell aria-label="Top center"></button>
+        <button class="cell" data-cell aria-label="Top right"></button>
+        <button class="cell" data-cell aria-label="Middle left"></button>
+        <button class="cell" data-cell aria-label="Middle center"></button>
+        <button class="cell" data-cell aria-label="Middle right"></button>
+        <button class="cell" data-cell aria-label="Bottom left"></button>
+        <button class="cell" data-cell aria-label="Bottom center"></button>
+        <button class="cell" data-cell aria-label="Bottom right"></button>
+      </section>
+
+      <section class="status" aria-live="polite">
+        <div class="turn">
+          <span class="chip" id="turn-chip">X</span>
+          <p id="turn-text">Player X to move</p>
+        </div>
+        <p class="message" id="message" role="status"></p>
+        <button class="reset" id="reset" type="button">Reset Board</button>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
